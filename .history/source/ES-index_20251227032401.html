@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- Basic Page Needs
+  ================================================== -->
+  <meta charset="utf-8">
+  <title>Elizabeth Sharon - Portfolio</title>
+
+  <!-- Mobile Specific Metas
+  ================================================== -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Creative Portfolio Template">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="author" content="Themefisher">
+  <meta name="generator" content="Themefisher Kross Template v1.0">
+  
+  <!-- theme meta -->
+  <meta name="theme-name" content="kross" />
+  
+  
+  <!-- ** Plugins Needed for the Project ** -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <!-- slick slider -->
+  <link rel="stylesheet" href="plugins/slick/slick.css">
+  <!-- themefy-icon -->
+  <link rel="stylesheet" href="plugins/themify-icons/themify-icons.css">
+  <!--Font Awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+  <!-- Main Stylesheet -->
+  <link href="ES-Portfolio.css" rel="stylesheet">
+  <script src="js/script.js"></script>
+
+</head>
+<body>
+
+  
+
+
+<header class="navigation fixed-top">
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <a class="navbar-brand font-tertiary h3" href="ES-index.html"><img src="/source/ES.logo copy.jpg" height="100" width="auto" alt="Myself"></a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation"
+      aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse text-center" id="navigation">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="ES-aboutme.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="ES-contactme.html">Contact</a>
+        </li>
+        <li>>
+          <button id="downloadBtn" class="btn btn-primary">Download Resume</button>
+            <script>
+            document.getElementById('downloadBtn').addEventListener('click', function() {
+              const link = document.createElement('a');
+              link.href = 'https://drive.google.com/file/d/1T01BFub2UfoHqGlTRsB_HGeEQEEJlUB-/view?usp=sharing';
+              link.download = 'Elizabeth.Sharon.Resume.pdf'; 
+              link.click();
+            });
+            </script>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<!-- hero area -->
+<section class="hero-area bg-primary" id="parallax">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-11 mx-auto">
+        <h1 class="text-white font-tertiary">Hi! I’m <br> Elizabeth</h1>
+        <h2 class="hero-subtitle text-white font-tertiary">Sr. Customer Success Manager </h2>
+        <h4 class="text-white font-tertiary">Software Developer (in training)</h4>
+      </div>
+    </div>
+  </div>
+  <div class="layer-bg w-100">
+    <img class="img-fluid w-100" src="images/illustrations/leaf-bg.png" alt="bg-shape">
+  </div>
+  <div class="layer" id="l2">
+    <img src="images/illustrations/dots-cyan.png" alt="bg-shape">
+  </div>
+  <div class="layer" id="l3">
+    <img src="images/illustrations/leaf-orange.png" alt="bg-shape">
+  </div>
+  <div class="layer" id="l4">
+    <img src="images/illustrations/dots-orange.png" alt="bg-shape">
+  </div>
+  <div class="layer" id="l5">
+    <img src="images/illustrations/leaf-yellow.png" alt="bg-shape">
+  </div>
+  <div class="layer" id="l6">
+    <img src="images/illustrations/leaf-cyan.png" alt="bg-shape">
+  </div>
+  <div class="layer" id="l7">
+    <img src="images/illustrations/dots-group-orange.png" alt="bg-shape">
+  </div>
+  <div class="layer" id="l8">
+    <img src="images/illustrations/leaf-pink-round.png" alt="bg-shape">
+  </div>
+  <div class="layer" id="l9">
+    <img src="images/illustrations/leaf-cyan-2.png" alt="bg-shape">
+  </div>
+  <!-- social icon -->
+  <ul class="list-unstyled ml-5 mt-3 position-relative zindex-1">
+    <li class="mb-3"><a class="text-white" href="https://themefisher.com/"><i class="ti-facebook"></i></a></li>
+    <li class="mb-3"><a class="text-white" href="https://themefisher.com/"><i class="ti-instagram"></i></a></li>
+    <li class="mb-3"><a class="text-white" href="https://themefisher.com/"><i class="ti-dribbble"></i></a></li>
+    <li class="mb-3"><a class="text-white" href="https://themefisher.com/"><i class="ti-twitter"></i></a></li>
+  </ul>
+  <!-- /social icon -->
+</section>
+<!-- /hero area -->
+
+<!-- about -->
+<section class="section">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 mx-auto text-center">
+        <p class="font-secondary paragraph-lg text-dark">When I’m not wrangling customers or code, you’ll find me experimenting with new ideas, geeking out over tech, or just figuring out the best way to make a complicated thing feel simple. I’m excited for the journey—and for the things I get to build along the way.</p>
+        <a href="ES-aboutme.html" class="btn btn-transparent">know more</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /about -->
+
+<!-- skills -->
+<section class="section">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <h2 class="section-title">Tools & Technologies</h2>
+      </div>
+      <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+        <div class="card shadow text-center">
+          <div class="position-relative rounded-top progress-wrapper" data-color="#fdb157">
+            <div class="wave" data-progress="90%"></div>
+          </div>
+          <div class="card-footer bg-white">
+            <h4 class="card-title">Data Analytics & Visualization</h4>
+            <ul>
+              <li><i class="fa-solid fa-caret-right"></i> HTML, CSS, Bootstrap, API</li>
+              <li><i class="fa-solid fa-caret-right"></i> VS Code, CodePen</li>
+              <li><i class="fa-solid fa-caret-right"></i> Metabase, Excel, Tableau</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+        <div class="card shadow text-center">
+          <div class="position-relative rounded-top progress-wrapper" data-color="#9473e6">
+            <div class="wave" data-progress="60%"></div>
+          </div>
+          <div class="card-footer bg-white">
+            <h4 class="card-title">Customer Success & CRM</h4>
+            <ul>
+              <li><i class="fa-solid fa-caret-right"></i> HubSpot, Salesforce, Outreach</li>
+              <li><i class="fa-solid fa-caret-right"></i> Gong, Pendo.io, Slack, Canva</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+        <div class="card shadow text-center">
+          <div class="position-relative rounded-top progress-wrapper" data-color="#bdecf6">
+            <div class="wave" data-progress="80%"></div>
+          </div>
+          <div class="card-footer bg-white">
+            <h4 class="card-title">Project & Workflow Management</h4>
+            <ul>
+              <li><i class="fa-solid fa-caret-right"></i> Jira, Zendesk, Intercom</li>
+              <li><i class="fa-solid fa-caret-right"></i> Notion, Trello</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /skills -->
+
+<!-- experience -->
+<section class="section">
+  <div class="container">
+    <div class="row justify-content-around">
+      <div class="col-lg-12 text-center">
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="col-lg-3 col-md-4 text-center">
+        <img src="images/experience/icon-3.png" alt="icon">
+        <p class="mb-0">Sep 2019 - June 2022</p>
+        <h4>Customer Success Manager</h4>
+        <h6 class="text-light">Convoy</h6>
+      </div>
+      <div class="col-lg-3 col-md-4 text-center">
+        <img src="images/experience/icon-2.png" alt="icon">
+        <p class="mb-0">Dec 2022 - Jan 2024</p>
+        <h4>Territory Account Manager</h4>
+        <h6 class="text-light">Keepe, Inc.</h6>
+      </div>
+      <div class="col-lg-3 col-md-4 text-center">
+        <img src="images/experience/icon-1.png" alt="icon">
+        <p class="mb-0">April 2024 - May 2025</p>
+        <h4>Customer Success Manager</h4>
+        <h6 class="text-light">Alvys</h6>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ./experience -->
+
+<!-- education -->
+<section class="section position-relative">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="col-lg-4 col-md-4 mb-80">
+        <div class="d-flex">
+          <div class="mr-lg-5 mr-3">
+            <i class="ti-medall icon icon-light icon-bg bg-white shadow rounded-circle d-block"></i>
+          </div>
+          <div>
+            <p class="text-dark mb-1">Certificate</p>
+            <h4 class="whitetext">Web Development Fundamentals</h4>
+            <p class="mb-0 text-light">NuCamp</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-4 mb-80">
+        <div class="d-flex">
+          <div class="mr-lg-5 mr-3">
+            <i class="ti-medall icon icon-light icon-bg bg-white shadow rounded-circle d-block"></i>
+          </div>
+          <div>
+            <p class="text-dark mb-1">Graduate Certificate</p>
+            <h4 class="whitetext">Nonprofit Management and Leadership </h4>
+            <p class="mb-0 text-light">University of Missouri-Kansas City</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-4 mb-80">
+        <div class="d-flex">
+          <div class="mr-lg-5 mr-3">
+            <i class="ti-medall icon icon-light icon-bg bg-white shadow rounded-circle d-block"></i>
+          </div>
+          <div>
+            <p class="text-dark mb-1">Bachelor of Arts</p>
+            <h4>Psychological Science</h4>
+            <p class="mb-0 text-light">University of Central Missouri</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- bg image -->
+  <img class="img-fluid edu-bg-image w-100" src="images/backgrounds/education-bg.png" alt="bg-image">
+</section>
+<!-- /education -->
+
+<!-- CONTACT PAGE -->
+<section class="section section-on-footer" data-background="images/backgrounds/bg-dots.png">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <!-- Contact Form Wrapper -->
+        <div class="rounded text-center contact-form">
+          <h2 class="my-5">Contact Form</h2>
+          <form action="#" class="row">
+            <!-- Name -->
+            <div class="col-md-6">
+              <input type="text" id="name" name="name" placeholder="Full Name" class="form-control px-3 mb-4" required>
+            </div>
+            <!-- Email -->
+            <div class="col-md-6">
+              <input type="email" id="email" name="email" placeholder="Email Address" class="form-control px-3 mb-4" required>
+            </div>
+            <!-- Message -->
+            <div class="col-12">
+              <textarea name="message" id="message" placeholder="Type Message Here" class="form-control px-3 mb-4" required></textarea>
+            </div>
+            <!-- Submit Button -->
+            <div class="col-lg-6 col-10 mx-auto">
+              <button type="submit" class="btn btn-primary">Send</button>
+            </div>
+          </form>
+
+          <!-- Footer Social Links -->
+          <div class="footer-connect mt-4">
+            <a href="https://www.linkedin.com/in/elizabethsharon" target="_blank" class="btn-social">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/elizabethsharon" target="_blank" class="btn-social">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark">
+  <div class="section">
+    <div class="container">
+      <div class="row justify-content-center">
+        
+        <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+          <h5 class="text-light">Email</h5>
+          <p class="text-white paragraph-lg font-secondary">elizabethsharon16@email.com</p>
+        </div>
+        
+        <div class="col-md-2 text-center mb-4 mb-md-0">
+          <h5 class="text-light">Phone</h5>
+          <p class="text-white paragraph-lg font-secondary">+1 816-377-0823</p>
+        </div>
+        
+        <div class="col-md-3 text-center text-md-start">
+          <!-- LinkedIn button -->
+          <a href="https://www.linkedin.com/in/elizabethsharon" target="_blank" 
+             class="btn mb-2" style="background-color:#0A66C2; color:white; font-size: 18px; padding: 10px 20px; border-radius:8px; min-width: 180px; text-align:center;">
+            <i class="fab fa-linkedin fa-lg me-2"></i> LinkedIn
+          </a>
+          
+          <!-- GitHub button -->
+          <a href="https://github.com/elizabethsharon" target="_blank" 
+             class="btn" style="background-color:#333; color:white; font-size: 18px; padding: 10px 20px; border-radius:8px; min-width: 180px; text-align:center;">
+            <i class="fab fa-github fa-lg me-2"></i> GitHub
+          </a>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+
+  <!--CopyRight footer-->
+  <div class="border-top text-center border-dark py-5">
+    <p class="mb-0 text-light">
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script> 
+      Designed &amp; Developed by <a class="text-white-50" href="Themefisher">Themefisher</a>
+    </p>
+  </div>
+</footer>
+
+
+<!-- jQuery -->
+<script src="plugins/jQuery/jquery.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="plugins/bootstrap/bootstrap.min.js"></script>
+<!-- slick slider -->
+<script src="plugins/slick/slick.min.js"></script>
+<!-- filter -->
+<script src="plugins/shuffle/shuffle.min.js"></script>
+
+<!-- Main Script -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
